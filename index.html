@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today's picks</title>
+<style>
+:root { --bg:#f6f7f9; --card:#ffffff; --text:#1c2430; --muted:#5d6877; --accent:#2457d6; --off:#e4e7ec; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg:#12161c; --card:#1b212a; --text:#e8ecf2; --muted:#9aa5b4; --accent:#7ea4ff; --off:#2a313c; } }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; margin: 8px 0 4px; }
+.notice { color: var(--muted); font-size: .9rem; margin: 0 0 20px; }
+.card { background: var(--card); border-radius: 14px; padding: 16px; margin: 0 0 14px; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.card h2 { font-size: 1.2rem; margin: 2px 0 6px; }
+.card p { margin: 0 0 12px; line-height: 1.45; }
+.date { color: var(--muted); font-size: .8rem; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { display: inline-block; padding: 10px 14px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
+.btn.off { background: var(--off); color: var(--muted); font-weight: 500; }
+.empty, footer { color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Today's picks</h1>
+<p class="notice">Some links on this page are affiliate links. If you buy through them we may earn a commission, at no extra cost to you. The links open the store, where you can check the details.</p>
+<p class="empty">The first pick is coming soon.</p>
+<footer></footer>
+</main>
+</body>
+</html>
